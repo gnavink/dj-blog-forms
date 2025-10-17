@@ -1,0 +1,43 @@
+Blog-Form Create/Update/Delete Github Link:
+
+1) SETTING UP THE CODEBASE
+   =======================
+       Use the blog codebase 
+a) Activate Virtual Environment:   
+	       .\.venv\Scripts\activate.ps1
+
+b) Run Django Server:
+		python  manage.py  runserver 
+    
+   Check whether the home page lists all your posts   
+		
+
+2) MODIFYING VIEWS TO CLASS BASED VIEWS
+  =============================================
+
+a) List View: Create generic class based view (GCBV) function post_list :
+      -  Modify views.py 
+      -  Modify urls.py
+      -  Modify home.html - Context is now post_list
+
+b) Detail View: Create generic class based view (GCBV) function post_detail :
+      -  Modify views.py 
+      -  Modify urls.py
+      -  Create post_detail.html
+
+e)  Testing the Pages App:
+	i)  Testing the Home page with Hard coded values
+        ii) Testing the About page with Hard coded values
+        iii) Testing home1.html , about1.html using simple html pages
+        iv) Modify about page view to use about2.html passing context to the template engine
+        v) Modify home page view to use home2.html passing context to the template engine
+        vi) Use Class based Simple About Page View 
+               - Edit views.py : Modify about page view function to use class based view. Use about1.html
+               - Edit pages/urls.py to make about page view function as class based view
+        vii) Passing context to template engine in about view as class based views:
+                Edit views.py : Modify about page view function to use class based view. Use about3.html
+        viii) Inheritance:
+                 Add base.html to templates folder
+                 Modify home page view to use inheritance from base.html . Use home3.html
+                 Modify about page view to use inheritance from base.html 
+                               

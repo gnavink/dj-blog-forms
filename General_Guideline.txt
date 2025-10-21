@@ -1,5 +1,3 @@
-
-
 1) SETTING UP THE CODEBASE
    =======================
        Use the blog codebase 
@@ -42,3 +40,37 @@ e) Delete View:
       - Modify urls.py
       - Create post_delete.html
       - Modify  post_detail.html to have a new link for deletion
+
+3) Providing Login Feature:
+     a) mkdir templates/registration
+        Add login.html inside templates/registration. Copy from github
+        Modify django_project/settings.py to have 
+           LOGIN_REDIRECT_URL = "home"  
+           LOGOUT_REDIRECT_URL = "home" 
+        Modify django_project/urls.py to have route for accounts/
+        Modify base.html to check whether user is logged in. If so,
+        greet the user. If noy, ask him to login in the else tag
+ 
+     b) Create logout feature by modifying base.html with the help of
+        <form></form>
+        Reload home page , one shall see the logout button
+
+     c) Create accounts app: 
+          python manage.py startapp accounts
+          Modify django_project/settings.py, django_project/urls.py
+          Add accounts/urls.py from github
+
+     d)   Add view function: 
+             Modify accounts/views.py from github
+
+     e)   Add the templates 
+             - Add registration/signup.html 
+             Access 127.0.0.1/accounts/signup/
+             Better to modify base.html to have SignUp link
+             Create a new user and check whether login works
+  
+      
+
+
+
+             
